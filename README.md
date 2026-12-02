@@ -4,7 +4,7 @@ Aplicación web desarrollada con React, TypeScript y Vite para consultar cotizac
 
 La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de CoinGecko.
 
-**Aplicación publicada:** https://pulso-abierto-react.vercel.app
+**Aplicación publicada:** https://pulso-abierto-react-one.vercel.app
 
 ## Tecnologías utilizadas
 
@@ -28,7 +28,7 @@ La aplicación permite consultar Bitcoin, Ethereum y Solana mediante la API de C
 Clonar el repositorio:
 
 ```bash
-git clone [https://github.com/locodkno78/pulso-abierto-react.git](https://github.com/locodkno78/pulso-abierto-react.git)
+git clone [https://github.com/victoria3emilce-dev/pulso-abierto-react.git](https://github.com/victoria3emilce-dev/pulso-abierto-react.git)
 ```
 
 Ingresar a la carpeta del proyecto:
@@ -47,6 +47,7 @@ Iniciar el servidor de desarrollo:
 
 ```bash
 npm run dev
+```
 
 Abrir en el navegador la URL que muestra Vite en la terminal.
 
@@ -68,7 +69,6 @@ Para ejecutar todas las pruebas automatizadas:
 ```bash
 npm run test:run
 ```
-
 
 Las pruebas utilizan Vitest y React Testing Library para verificar servicios, componentes y páginas de la aplicación.
 
@@ -114,10 +114,21 @@ Luego de la modificación se verificó que el proyecto compilara correctamente y
 
 La aplicación está publicada en Vercel:
 
-**https://pulso-abierto-react.vercel.app**
+**https://pulso-abierto-react-one.vercel.app**
 
 El proyecto utiliza integración con GitHub para mantener el despliegue actualizado a partir de los cambios enviados al repositorio.
 
 ## Variables de entorno
 
 La configuración actual del proyecto no requiere variables de entorno para su ejecución.
+````[cite: 2, 3, 4, 5, 6, 7, 16, 25]
+
+### Cómo guardar y subir esta actualización
+
+1. Reemplazá el contenido de `README.md` en Visual Studio Code y guardalo (`Ctrl + S`).
+2. Subí el cambio a GitHub desde la terminal:
+   ```powershell
+   git add README.md
+   git commit -m "Actualizar URL de despliegue y repositorio en README.md"
+   git push
+   ```
