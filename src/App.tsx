@@ -9,7 +9,7 @@ import HomePage from './pages/HomePage'
 import CryptoDetailPage from './pages/CryptoDetailPage'
 import NotFoundPage from './pages/NotFoundPage'
 
-import './Index.css'
+import './index.css'
 
 function App() {
   return (
